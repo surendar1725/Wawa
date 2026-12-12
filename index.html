@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAWA’s Restaurant &amp; Cafe — Northeast Indian kitchen, Auroville</title>
+<meta name="description" content="Momos, thukpa, smoked pork and beef chilli in a bamboo hut on Auroville Road, next to Auroville Bakery. See the full menu and how to get here.">
+<meta name="theme-color" content="#0D2721">
+<meta property="og:title" content="WAWA’s — Pondicherry went French. We went Northeast.">
+<meta property="og:description" content="Northeast Indian food in a bamboo hut on Auroville Road. Come visit and have our momos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D2721'/%3E%3Cpath d='M10 46C10 28 24 16 32 16s22 12 22 30c0 5-8 7-22 7s-22-2-22-7z' fill='%23E8EFEA'/%3E%3Cpath d='M32 18q-6 12-12 24M32 18q-2 12-4 24M32 18q2 12 4 24M32 18q6 12 12 24' stroke='%230D2721' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=tanker@400&f[]=supreme@400,500,700&display=swap">
+<style>
+/* Fonts: Tanker is a hand-cut, heavy poster face that reads like a roadside stall sign; Supreme is a calm, slightly quirky sans for a long menu. */
+:root{
+  --pine:#0D2721; --mist:#E8EFEA; --surface:#F6F9F7;
+  --text:#0D2721; --text-muted:#435A52; --line:#7E948C;
+  --on-dark:#E8EFEA; --on-dark-muted:#A9BDB4;
+  --accent:#C8102E; --accent-press:#A50D26; --bamboo:#8DB86B;
+  --momo:#F4F6F1; --momo-shade:#CBD3CC;
+  --display:"Tanker","Arial Black",Impact,sans-serif;
+  --body:"Supreme","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;--s9:96px;--s10:128px;--s11:160px;
+  --t-sm:.875rem; --t-base:1.0625rem; --t-md:1.375rem; --t-lg:1.75rem; --t-xl:clamp(2.25rem,5vw,3.5rem);
+  --t-2xl:clamp(3rem,9vw,7rem); --t-3xl:clamp(3.5rem,12.5vw,11rem);
+  --r1:8px; --r2:20px; --pill:999px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--mist);color:var(--text);font-family:var(--body);font-size:var(--t-base);line-height:1.5;overflow-x:hidden}
+::selection{background:var(--bamboo);color:var(--pine)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,64px)}
+.measure{max-width:60ch}
+:focus-visible{outline:3px solid var(--pine);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--bamboo)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:var(--s2);min-height:48px;padding:0 var(--s5);border:0;border-radius:var(--pill);
+  font:700 var(--t-base)/1 var(--body);text-decoration:none;cursor:pointer;transition:transform .18s var(--ease),background-color .18s var(--ease)}
+.btn-go{background:var(--accent);color:#fff}
+.btn-go:hover{background:var(--accent-press)}
+.btn-go:active{transform:scale(.97)}
+.dark .btn-go{box-shadow:0 0 0 2px var(--on-dark)}
+.link{font-weight:500;text-underline-offset:4px;text-decoration-thickness:1px;display:inline-flex;align-items:center;min-height:44px}
+.link:hover{text-decoration-thickness:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--mist)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:72px}
+.brand{font-family:var(--display);font-size:1.75rem;text-decoration:none;line-height:1}
+.nav ul{display:flex;gap:var(--s5);list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;display:inline-flex;min-height:44px;align-items:center;padding:0 2px;color:var(--text-muted);transition:color .18s}
+.nav ul a:hover,.nav ul a[aria-current="true"]{color:var(--text)}
+.nav ul a[aria-current="true"]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+@media (max-width:760px){.nav ul{display:none}.nav .btn{min-height:44px;padding:0 var(--s4)}}
+
+/* hero */
+.hero{background:var(--pine);color:var(--on-dark);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:var(--s6);min-height:calc(100svh - 72px);padding-block:var(--s8)}
+.hero h1{font-size:var(--t-3xl);line-height:.92}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line.sm{font-size:.36em;line-height:1.1;color:var(--on-dark-muted);margin-bottom:.35em}
+.hero h1 .line:nth-child(3){overflow:visible}
+.hero h1 .line:nth-child(3) span{transform:translateY(16px);opacity:0;animation:fadeup .6s .3s var(--ease) forwards}
+.hero h1 .line:nth-child(3) .steamword{opacity:1;transform:none;animation:none}
+@keyframes fadeup{to{transform:none;opacity:1}}
+.hero h1 .line span{display:inline-block;transform:translateY(105%);animation:rise .9s var(--ease) forwards}
+.hero h1 .line:nth-child(2) span{animation-delay:.12s}
+.hero h1 .line:nth-child(3) span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.steamword{position:relative;white-space:nowrap}
+.steamword svg{position:absolute;left:calc(100% - .2em);bottom:.1em;width:.5em;height:auto;overflow:visible;pointer-events:none}
+.steamword path{fill:none;stroke:var(--bamboo);stroke-width:9;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1.4s .9s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero .lede{font-size:var(--t-md);color:var(--on-dark-muted);margin:var(--s6) 0 var(--s6);max-width:34ch}
+.hero .lede strong{color:var(--on-dark);font-weight:500}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s5)}
+.hero-actions .link{color:var(--on-dark)}
+.hero-art{position:relative;aspect-ratio:1/1;max-width:560px;width:100%;justify-self:end}
+.hero-art svg{width:100%;height:100%;overflow:visible}
+.steam{fill:none;stroke:var(--on-dark);stroke-width:6;stroke-linecap:round;opacity:0;animation:steam 3.6s var(--ease) infinite}
+.steam.s2{animation-delay:1.2s}.steam.s3{animation-delay:2.4s}
+@keyframes steam{0%{opacity:0;transform:translateY(16px)}30%{opacity:.55}100%{opacity:0;transform:translateY(-16px)}}
+#heroMomo{transition:transform .4s var(--ease)}
+.hero-note{position:absolute;right:0;bottom:-4%;font-size:var(--t-sm);color:var(--on-dark-muted);max-width:22ch;text-align:right}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;min-height:auto;padding-block:var(--s7) var(--s8)}.hero-art{justify-self:center;max-width:380px;order:-1}.hero-note{display:none}}
+
+/* signature dishes */
+.sig{padding:var(--s10) 0}
+.sig h2{font-size:var(--t-2xl);max-width:14ch}
+.sig .intro{margin-top:var(--s5);color:var(--text-muted);font-size:var(--t-md);max-width:44ch}
+.dishes{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s5);margin-top:var(--s8)}
+.dish{border-radius:var(--r2);padding:var(--s6);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:var(--s5)}
+.dish h3{font-size:var(--t-xl)}
+.dish p{max-width:38ch}
+.price{font-variant-numeric:tabular-nums;font-weight:700;font-size:var(--t-md)}
+.d-pork{grid-column:1 / span 7;grid-row:span 2;background:var(--pine);color:var(--on-dark);min-height:620px}
+.d-pork p{color:var(--on-dark-muted)}
+.d-pork h3{font-size:var(--t-2xl)}
+.d-beef{grid-column:8 / span 5;background:var(--surface)}
+.d-jhol{grid-column:8 / span 5;background:var(--bamboo);color:var(--pine)}
+.d-thukpa{grid-column:1 / span 12;background:var(--surface);display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.dish .art{width:100%;max-width:420px}
+.d-pork .art{max-width:520px;align-self:center}
+.d-beef .art,.d-jhol .art{max-width:220px;align-self:flex-end}
+.d-beef .beef-art{max-width:300px}
+.smoke path{fill:none;stroke:var(--on-dark-muted);stroke-width:5;stroke-linecap:round;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.8s var(--ease)}
+.smoke path:nth-child(2){transition-delay:.25s}.smoke path:nth-child(3){transition-delay:.5s}
+.in .smoke path{stroke-dashoffset:0}
+.noodle-lift{transform:translateY(14px);transition:transform 1s var(--ease)}
+.in .noodle-lift{transform:none}
+.small{font-size:var(--t-sm)}
+@media (max-width:900px){.dishes{grid-template-columns:1fr}.d-pork,.d-beef,.d-jhol,.d-thukpa{grid-column:auto;grid-row:auto;min-height:0}.d-thukpa{grid-template-columns:1fr}}
+
+/* builder */
+.builder{background:var(--surface);padding:var(--s10) 0}
+.builder-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:center}
+.builder h2{font-size:var(--t-2xl)}
+.builder .intro{margin:var(--s5) 0 var(--s6);color:var(--text-muted);font-size:var(--t-md)}
+fieldset{border:0;margin:0 0 var(--s5);padding:0}
+legend{font-weight:700;margin-bottom:var(--s3);padding:0}
+.choices{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.choices input{position:absolute;opacity:0;pointer-events:none}
+.choices label{display:inline-flex;align-items:center;min-height:48px;padding:0 var(--s5);border-radius:var(--pill);border:2px solid var(--line);cursor:pointer;font-weight:500;transition:background-color .18s,color .18s,border-color .18s}
+.choices label:hover{border-color:var(--pine)}
+.choices input:checked + label{background:var(--pine);border-color:var(--pine);color:var(--on-dark)}
+.choices input:focus-visible + label{outline:3px solid var(--pine);outline-offset:3px}
+.plate{position:relative;text-align:center}
+.plate svg{width:100%;max-width:520px;margin:0 auto}
+.momo-g{transition:transform .35s var(--ease)}
+.momo-g.pop{transform:translateY(-12px)}
+.order{margin-top:var(--s4)}
+.order .name{font-family:var(--display);font-size:var(--t-xl)}
+.order .amount{font-family:var(--display);font-size:var(--t-2xl);font-variant-numeric:tabular-nums;color:var(--accent)}
+.order .hint{color:var(--text-muted);max-width:40ch;margin:var(--s3) auto 0}
+@media (max-width:900px){.builder-grid{grid-template-columns:1fr}.plate{order:-1}}
+
+/* chilli */
+.chilli{background:var(--accent);color:#fff;padding:var(--s10) 0;overflow:hidden}
+.chilli-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--s7);align-items:center}
+.chilli h2{font-size:var(--t-2xl)}
+.chilli p{font-size:var(--t-md);margin-top:var(--s5);max-width:40ch}
+.heat{margin-top:var(--s7)}
+.heat label{font-weight:700;display:block;margin-bottom:var(--s3)}
+.heat input[type=range]{width:100%;max-width:440px;height:44px;accent-color:#fff;cursor:pointer;background:transparent}
+.heat input:focus-visible{outline:3px solid #fff}
+.heat output{display:block;font-family:var(--display);font-size:var(--t-xl);margin-top:var(--s3);min-height:2.3em}
+#chilliPod{transform-origin:50% 20%;transition:transform .25s var(--ease)}
+.chutneys{list-style:none;margin:var(--s7) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--s5) var(--s6)}
+.chutneys b{display:block;font-size:var(--t-md)}
+.chutneys span{font-variant-numeric:tabular-nums}
+@media (max-width:900px){.chilli-grid{grid-template-columns:1fr}.chilli-art{max-width:260px}}
+
+/* menu */
+.menu{padding:var(--s10) 0}
+.menu-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:var(--s5)}
+.menu h2{font-size:var(--t-2xl)}
+.menu-head p{color:var(--text-muted);max-width:40ch}
+.menu-controls{position:sticky;top:72px;z-index:10;background:var(--mist);padding:var(--s4) 0;margin-top:var(--s6)}
+.tabs{display:flex;gap:var(--s2);overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button,.protein button{flex:none;min-height:44px;padding:0 var(--s4);border-radius:var(--pill);border:2px solid transparent;background:transparent;font:500 var(--t-base)/1 var(--body);color:var(--text-muted);cursor:pointer;transition:color .18s,background-color .18s}
+.tabs button:hover,.protein button:hover{color:var(--text)}
+.tabs button[aria-pressed="true"]{background:var(--pine);color:var(--on-dark)}
+.protein{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s2)}
+.protein button{border-color:var(--line)}
+.protein button[aria-pressed="true"]{border-color:var(--pine);color:var(--text);font-weight:700}
+.menu-list{columns:2 380px;column-gap:var(--s8);margin-top:var(--s6)}
+.menu-group{break-inside:avoid;margin-bottom:var(--s7)}
+.menu-group h3{font-size:var(--t-lg);margin-bottom:var(--s3)}
+.menu-group .note{color:var(--text-muted);font-size:var(--t-sm);margin:-4px 0 var(--s3)}
+.row{display:grid;grid-template-columns:1fr auto;gap:var(--s4);padding:10px 0;border-bottom:1px solid #C5D2CB;align-items:baseline}
+.row .desc{grid-column:1/-1;color:var(--text-muted);font-size:var(--t-sm);margin-top:-6px}
+.row .p{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.empty{padding:var(--s7) 0;color:var(--text-muted);font-size:var(--t-md)}
+.fine{color:var(--text-muted);font-size:var(--t-sm);margin-top:var(--s5);max-width:70ch}
+
+/* hut */
+.hut{background:var(--pine);color:var(--on-dark);padding:var(--s10) 0}
+.hut-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:var(--s8);align-items:center}
+.hut h2{font-size:var(--t-2xl)}
+.hut p{color:var(--on-dark-muted);font-size:var(--t-md);margin-top:var(--s5);max-width:42ch}
+.hut p strong{color:var(--on-dark);font-weight:500}
+.hut-art svg{width:100%;max-width:620px}
+.swing{transform-origin:350px 168px;animation:swing 4s ease-in-out infinite alternate}
+@keyframes swing{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+@media (max-width:900px){.hut-grid{grid-template-columns:1fr}}
+
+/* reviews */
+.voices{padding:var(--s10) 0}
+.voices h2{font-size:var(--t-xl);margin-bottom:var(--s8);max-width:20ch}
+.quotes{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s7) var(--s6)}
+blockquote{margin:0}
+blockquote p{font-family:var(--display);line-height:1.1;text-indent:-.4em}
+blockquote footer{margin-top:var(--s4);color:var(--text-muted);font-size:var(--t-sm)}
+.q1{grid-column:1/span 8}.q1 p{font-size:var(--t-2xl)}
+.q2{grid-column:7/span 6}.q2 p{font-size:var(--t-xl)}
+.q3{grid-column:1/span 5}.q3 p{font-size:var(--t-xl)}
+.q4{grid-column:6/span 7}.q4 p{font-size:var(--t-xl)}
+@media (max-width:900px){.quotes{grid-template-columns:1fr}.q1,.q2,.q3,.q4{grid-column:auto}}
+
+/* visit */
+.visit{background:var(--surface);padding:var(--s10) 0}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s8);align-items:start}
+.visit h2{font-size:var(--t-xl);max-width:16ch}
+.notfar{font-family:var(--display);font-size:var(--t-2xl);line-height:1;color:var(--accent);margin-top:var(--s3)}
+.facts{margin-top:var(--s6);display:grid;gap:var(--s5)}
+.facts dt{font-weight:700}
+.facts dd{margin:var(--s1) 0 0;color:var(--text-muted)}
+.facts dd a{color:var(--text)}
+.visit .btn{margin-top:var(--s6)}
+.map svg{width:100%;border-radius:var(--r2);background:var(--mist)}
+.pin{animation:pin 1.6s var(--ease) infinite alternate}
+@keyframes pin{to{transform:translateY(-8px)}}
+@media (max-width:900px){.visit-grid{grid-template-columns:1fr}}
+
+/* close + footer */
+.close{background:var(--pine);color:var(--on-dark);padding:var(--s6) 0}
+.close h2{font-size:var(--t-3xl);line-height:.92}
+.close p{font-size:var(--t-md);color:var(--on-dark-muted);margin:var(--s5) auto var(--s6);max-width:36ch}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s4);color:var(--on-dark-muted);font-size:var(--t-sm);text-align:left}
+.foot a{color:var(--on-dark)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .hero h1 .line span{transform:none}
+  .steamword path,.smoke path{stroke-dashoffset:0}
+  .steam{opacity:.4}
+  .reveal{opacity:1;transform:none}
+  .noodle-lift{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="sr" href="#menu">Skip to the menu</a>
+
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top">WAWA’s</a>
+    <ul>
+      <li><a href="#dishes">What to order</a></li>
+      <li><a href="#momos">Momos</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#hut">The hut</a></li>
+      <li><a href="#visit">Find us</a></li>
+    </ul>
+    <a class="btn btn-go" href="https://www.google.com/maps/search/?api=1&amp;query=WAWA%27s+Restaurant+%26+Cafe+Auroville+Road" target="_blank" rel="noopener">Get directions</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero dark" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="hero-h">
+        <span class="line sm"><span>Pondicherry went French.</span></span>
+        <span class="line"><span>We went</span></span>
+        <span class="line"><span class="steamword">Northeast.<svg viewBox="0 0 100 160" aria-hidden="true"><path d="M30 150 C 10 115, 55 95, 30 55 S 40 10, 50 0"/><path d="M72 140 C 55 110, 92 92, 72 60"/></svg></span></span>
+      </h1>
+      <p class="lede"><strong>Come, step into our little piece of the Northeast.</strong> Sit back on a floor cushion, get comfortable, and let the food come to you. We’re on Auroville Road, next to Auroville Bakery.</p>
+      <div class="hero-actions">
+        <a class="btn btn-go" href="https://www.google.com/maps/search/?api=1&amp;query=WAWA%27s+Restaurant+%26+Cafe+Auroville+Road" target="_blank" rel="noopener">Get directions</a>
+        <a class="link" href="#menu">Or read the whole menu first</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 500 500">
+        <g transform="translate(0,10)">
+          <path class="steam s1" d="M190 150 C 170 120, 210 100, 190 70"/>
+          <path class="steam s2" d="M250 140 C 230 105, 275 85, 250 45"/>
+          <path class="steam s3" d="M310 150 C 290 120, 330 100, 310 70"/>
+        </g>
+        <!-- steamer basket -->
+        <ellipse cx="250" cy="400" rx="215" ry="52" fill="#16372F"/>
+        <path d="M35 330 L35 400 A215 52 0 0 0 465 400 L465 330" fill="#1F4A3F"/>
+        <g stroke="#2E6152" stroke-width="4"><path d="M40 352 A212 50 0 0 0 460 352" fill="none"/><path d="M38 376 A213 51 0 0 0 462 376" fill="none"/></g>
+        <ellipse cx="250" cy="330" rx="215" ry="52" fill="#2E6152"/>
+        <ellipse cx="250" cy="330" rx="195" ry="42" fill="#16372F"/>
+        <g id="heroMomo">
+          <path d="M120 330 C 118 250, 200 190, 250 186 C 300 190, 382 250, 380 330 C 380 352, 330 362, 250 362 C 170 362, 120 352, 120 330 Z" fill="var(--momo)"/>
+          <g fill="none" stroke="var(--momo-shade)" stroke-width="5" stroke-linecap="round">
+            <path d="M250 196 Q 200 250 160 320"/><path d="M250 196 Q 225 260 212 335"/><path d="M250 196 Q 255 265 262 340"/><path d="M250 196 Q 290 260 312 332"/><path d="M250 196 Q 320 245 350 312"/>
+          </g>
+          <ellipse cx="250" cy="194" rx="16" ry="10" fill="var(--momo-shade)"/>
+        </g>
+      </svg>
+      <p class="hero-note">Steamed, pan fried, deep fried or kurkure. Veg, chicken, beef or pork.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SIGNATURE -->
+<section class="sig" id="dishes" aria-labelledby="sig-h">
+  <div class="wrap">
+    <h2 id="sig-h" class="reveal">Four things worth the drive from town</h2>
+    <p class="intro reveal">The dishes people come back for. Start here, then work through the rest of the menu on your second visit.</p>
+    <div class="dishes">
+      <article class="dish d-pork dark reveal">
+        <div>
+          <h3>Smoked pork</h3>
+          <p style="margin-top:var(--s4)">Fried hard with chilli and garlic until the edges catch, or slow in a curry with bamboo shoot or akhuni. One reviewer called it the best in town. We tend to agree.</p>
+        </div>
+        <svg class="art smoke-wrap" viewBox="0 0 520 360" aria-hidden="true">
+          <g class="smoke"><path d="M150 150 C 120 110, 180 90, 150 40"/><path d="M260 140 C 230 95, 295 75, 260 20"/><path d="M370 150 C 340 110, 400 90, 370 40"/></g>
+          <ellipse cx="260" cy="300" rx="240" ry="44" fill="#16372F"/>
+          <g transform="rotate(-4 260 240)">
+            <rect x="90" y="190" width="340" height="96" rx="22" fill="#5B2A2A"/>
+            <rect x="90" y="190" width="340" height="30" rx="15" fill="#EDE3DA"/>
+            <rect x="90" y="236" width="340" height="12" fill="#7A3B36"/>
+            <g stroke="#2A1414" stroke-width="6" stroke-linecap="round"><path d="M140 200 L170 276"/><path d="M220 200 L250 276"/><path d="M300 200 L330 276"/><path d="M380 200 L410 276"/></g>
+          </g>
+        </svg>
+        <p class="price">Smoked pork fry ₹320 &nbsp;/&nbsp; Smoked pork curry ₹340</p>
+      </article>
+
+      <article class="dish d-beef reveal">
+        <div>
+          <h3>Beef chilli</h3>
+          <p style="margin-top:var(--s3)">Thin slices, green chillies, onion and a dark glossy sauce. Order rice. You will want the sauce.</p>
+        </div>
+        <svg class="art beef-art" viewBox="0 0 260 180" aria-hidden="true">
+          <g class="steam-soft" fill="none" stroke="#9FB0A8" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M100 40 C 92 28, 108 20, 100 6"/><path d="M135 34 C 127 22, 145 14, 135 0"/><path d="M168 42 C 160 30, 176 22, 168 8"/></g>
+          <ellipse cx="130" cy="138" rx="124" ry="34" fill="#C9D3CD"/>
+          <ellipse cx="130" cy="130" rx="118" ry="32" fill="#FFFFFF"/>
+          <ellipse cx="130" cy="128" rx="96" ry="24" fill="#EEF2EF"/>
+          <path d="M44 126 C 50 104, 96 92, 132 94 C 172 92, 214 106, 216 126 C 212 144, 170 150, 130 150 C 88 150, 48 144, 44 126 Z" fill="#5E1A0E"/>
+          <path d="M70 118 C 90 104, 150 100, 190 112" stroke="#9C3A1C" stroke-width="5" fill="none" stroke-linecap="round" opacity=".55"/>
+          <g>
+            <path d="M62 120 C 70 104, 100 100, 112 110 C 104 124, 78 130, 62 120 Z" fill="#7A2614"/>
+            <path d="M70 114 C 80 108, 96 106, 104 110" stroke="#FFD9C2" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>
+            <path d="M112 116 C 122 98, 156 96, 168 108 C 158 124, 128 128, 112 116 Z" fill="#83301A"/>
+            <path d="M122 110 C 134 102, 150 102, 160 106" stroke="#FFD9C2" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>
+            <path d="M146 130 C 156 114, 188 112, 200 124 C 190 138, 162 142, 146 130 Z" fill="#7A2614"/>
+            <path d="M156 124 C 166 118, 182 116, 192 120" stroke="#FFD9C2" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>
+            <path d="M84 136 C 94 122, 124 120, 136 130 C 126 144, 98 146, 84 136 Z" fill="#8A3520"/>
+            <path d="M94 130 C 104 125, 118 124, 128 127" stroke="#FFD9C2" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7"/>
+          </g>
+          <g fill="none" stroke="#E8D3E3" stroke-width="5" stroke-linecap="round">
+            <path d="M100 104 C 108 96, 120 96, 128 102"/><path d="M170 132 C 178 126, 190 126, 196 132"/><path d="M60 132 C 66 126, 76 126, 82 130"/>
+          </g>
+          <g fill="#3F9A3A"><rect x="132" y="120" width="14" height="12" rx="3" transform="rotate(-12 139 126)"/><rect x="72" y="106" width="13" height="11" rx="3" transform="rotate(14 78 111)"/><rect x="178" y="104" width="13" height="11" rx="3" transform="rotate(-8 184 109)"/></g>
+          <g fill="none" stroke="#5FBF4A" stroke-width="3.5"><circle cx="118" cy="140" r="5"/><circle cx="160" cy="100" r="5"/><circle cx="96" cy="114" r="4.5"/><circle cx="190" cy="138" r="4.5"/></g>
+          <g fill="#F4EBD0"><ellipse cx="108" cy="122" rx="2" ry="1.2"/><ellipse cx="144" cy="112" rx="2" ry="1.2"/><ellipse cx="170" cy="122" rx="2" ry="1.2"/><ellipse cx="128" cy="136" rx="2" ry="1.2"/><ellipse cx="80" cy="124" rx="2" ry="1.2"/></g>
+          <g stroke="#7FCB5E" stroke-width="3" stroke-linecap="round"><path d="M150 140 l6 -3"/><path d="M66 112 l5 3"/><path d="M200 116 l5 -2"/></g>
+        </svg>
+        <p class="price">₹250</p>
+      </article>
+
+      <article class="dish d-jhol reveal">
+        <div>
+          <h3>Jhol momo</h3>
+          <p style="margin-top:var(--s3)">Momos sitting in a hot, tangy broth. Eat them with a spoon and drink what is left.</p>
+        </div>
+        <svg class="art" viewBox="0 0 220 150" aria-hidden="true">
+          <path d="M14 70 H206 C 200 120, 160 146, 110 146 C 60 146, 20 120, 14 70 Z" fill="#0D2721"/>
+          <ellipse cx="110" cy="70" rx="96" ry="18" fill="#B8432F"/>
+          <g fill="#F4F6F1"><path d="M58 72 c0-16 12-24 20-24 s20 8 20 24 c0 4-8 5-20 5 s-20-1-20-5z"/><path d="M100 74 c0-16 12-24 20-24 s20 8 20 24 c0 4-8 5-20 5 s-20-1-20-5z"/><path d="M138 70 c0-14 10-20 17-20 s17 6 17 20 c0 4-7 4-17 4 s-17 0-17-4z"/></g>
+          <g fill="#0D2721"><circle cx="50" cy="66" r="2.5"/><circle cx="96" cy="64" r="2"/><circle cx="168" cy="72" r="2.5"/></g>
+        </svg>
+        <p class="price small">Ask at the counter for today’s price</p>
+      </article>
+
+      <article class="dish d-thukpa reveal">
+        <div>
+          <h3>Thukpa</h3>
+          <p style="margin-top:var(--s3)">A big bowl of noodle soup, made for a rainy Pondicherry evening. Veg ₹140, chicken ₹170, beef ₹180, pork ₹200.</p>
+          <p class="price" style="margin-top:var(--s4)">From ₹140</p>
+        </div>
+        <svg class="art" viewBox="0 0 420 260" aria-hidden="true" style="justify-self:center">
+          <g class="noodle-lift">
+            <rect x="250" y="10" width="10" height="160" rx="5" fill="#4E7A3A" transform="rotate(18 255 90)"/>
+            <rect x="275" y="14" width="10" height="160" rx="5" fill="#4E7A3A" transform="rotate(24 280 94)"/>
+            <g fill="none" stroke="#E9D9A6" stroke-width="6" stroke-linecap="round"><path d="M262 96 C 250 130, 270 150, 250 180"/><path d="M272 100 C 262 135, 285 150, 266 182"/><path d="M282 104 C 276 138, 296 156, 282 184"/></g>
+          </g>
+          <path d="M40 150 H380 C 370 220, 300 252, 210 252 C 120 252, 50 220, 40 150 Z" fill="#0D2721"/>
+          <ellipse cx="210" cy="150" rx="170" ry="30" fill="#C9A24A"/>
+          <g fill="none" stroke="#E9D9A6" stroke-width="5"><path d="M90 150 q20-12 40 0 t40 0 t40 0"/><path d="M160 160 q20-12 40 0 t40 0 t40 0"/></g>
+          <g fill="#3E7D3A"><circle cx="120" cy="140" r="6"/><circle cx="300" cy="148" r="6"/><circle cx="210" cy="138" r="5"/></g>
+        </svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BUILDER -->
+<section class="builder" id="momos" aria-labelledby="mo-h">
+  <div class="wrap builder-grid">
+    <div>
+      <h2 id="mo-h">Sixteen ways to order a momo</h2>
+      <p class="intro">Pick a filling and how you want it cooked. The price updates as you go.</p>
+      <form id="momoForm" onsubmit="return false">
+        <fieldset>
+          <legend>Filling</legend>
+          <div class="choices" id="fill"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Cooked</legend>
+          <div class="choices" id="style"></div>
+        </fieldset>
+      </form>
+    </div>
+    <div class="plate">
+      <svg viewBox="0 0 520 380" aria-hidden="true">
+        <defs>
+          <clipPath id="mclip"><path id="mshape" d="M130 300 C 128 220, 210 160, 260 156 C 310 160, 392 220, 390 300 C 390 322, 340 332, 260 332 C 180 332, 130 322, 130 300 Z"/></clipPath>
+          <pattern id="crumb" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="6" r="3" fill="#B97D22"/><circle cx="16" cy="15" r="2.5" fill="#8E5C17"/><circle cx="14" cy="4" r="1.8" fill="#F1D48C"/></pattern>
+        </defs>
+        <ellipse cx="260" cy="342" rx="236" ry="38" fill="#2E6152"/>
+        <ellipse cx="260" cy="334" rx="212" ry="30" fill="#0D2721"/>
+        <g class="momo-g" id="momoG">
+          <path id="mbody" d="M130 300 C 128 220, 210 160, 260 156 C 310 160, 392 220, 390 300 C 390 322, 340 332, 260 332 C 180 332, 130 322, 130 300 Z" fill="#F4F6F1"/>
+          <g clip-path="url(#mclip)">
+            <rect id="mbase" x="120" y="300" width="280" height="40" fill="#8A5A2B" opacity="0"/>
+            <rect id="mcrumb" x="120" y="150" width="280" height="190" fill="url(#crumb)" opacity="0"/>
+          </g>
+          <g id="mpleats" fill="none" stroke="#CBD3CC" stroke-width="5" stroke-linecap="round">
+            <path d="M260 166 Q 210 220 170 292"/><path d="M260 166 Q 235 230 222 306"/><path d="M260 166 Q 265 235 272 310"/><path d="M260 166 Q 300 230 322 302"/><path d="M260 166 Q 330 215 360 284"/>
+          </g>
+          <ellipse id="mknot" cx="260" cy="164" rx="16" ry="10" fill="#CBD3CC"/>
+        </g>
+      </svg>
+      <div class="order" aria-live="polite">
+        <div class="name" id="oName">Pork momos, steamed</div>
+        <div class="amount" id="oPrice">₹180</div>
+        <p class="hint" id="oHint">Soft, juicy, and the way most people start.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHILLI -->
+<section class="chilli" aria-labelledby="ch-h">
+  <div class="wrap chilli-grid">
+    <div>
+      <h2 id="ch-h">The king chilli is not a decoration</h2>
+      <p>One of the hottest chillies on earth, grown in the Northeast and ground into a chutney here. A spoon on the side of your momos is plenty.</p>
+      <div class="heat">
+        <label for="brave">How brave are you feeling?</label>
+        <input id="brave" type="range" min="0" max="4" step="1" value="1">
+        <output id="braveOut" for="brave">Just a little on the side</output>
+      </div>
+      <ul class="chutneys">
+        <li><b>King chilli chutney</b> <span>₹110</span></li>
+        <li><b>Fermented fish chutney</b> Made with ngari. <span>₹110</span></li>
+        <li><b>Akhuni chutney</b> Fermented soybean. <span>₹110</span></li>
+        <li><b>Singju salad</b> Perilla seeds, veg or with fish. <span>₹150 / ₹180</span></li>
+        <li><b>Kimchi</b> Napa cabbage, radish, chilli. <span>₹140</span></li>
+      </ul>
+    </div>
+    <div class="chilli-art" aria-hidden="true">
+      <svg viewBox="0 0 300 420" style="width:100%">
+        <g id="chilliPod">
+          <path d="M150 60 C 120 60, 96 90, 104 140 C 112 200, 90 260, 120 330 C 140 380, 170 400, 168 360 C 165 320, 200 280, 196 210 C 192 150, 200 70, 150 60 Z" fill="#8E0B20"/>
+          <path d="M124 120 C 130 160, 118 210, 130 260" stroke="#E8EFEA" stroke-opacity=".35" stroke-width="7" fill="none" stroke-linecap="round"/>
+          <path d="M150 60 C 140 40, 150 20, 175 14 C 168 30, 168 44, 172 58 C 166 66, 156 66, 150 60 Z" fill="#3E7D3A"/>
+          <path d="M126 70 C 140 52, 172 52, 184 74 C 170 70, 140 70, 126 70 Z" fill="#2F6B2D"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="menu-head">
+      <h2 id="menu-h">The whole menu</h2>
+      <p>Northeast Indian, Tibetan, Korean and desi-Chinese. Most dishes come veg, chicken, beef or pork, and the kitchen will change a dish to your liking.</p>
+    </div>
+    <div class="menu-controls">
+      <div class="tabs" role="group" aria-label="Section" id="tabs"></div>
+      <div class="protein" role="group" aria-label="Filling" id="protein"></div>
+    </div>
+    <div class="menu-list" id="menuList" aria-live="polite"></div>
+    <p class="fine">Prices are from the restaurant’s published menu, with 5% GST added to the bill. They may have changed since, so check at the counter. Ask for no dairy and most veg dishes can be made vegan.</p>
+  </div>
+</section>
+
+<!-- HUT -->
+<section class="hut dark" id="hut" aria-labelledby="hut-h">
+  <div class="wrap hut-grid">
+    <div>
+      <h2 id="hut-h">Shoes off, cushion down</h2>
+      <p>Eat in thatched huts, inside or out, on chairs or on <strong>floor cushions over bamboo mats</strong>. There is a garden with swings and there is always music on.</p>
+      <p>The kitchen cooks the food of the Northeast: bamboo shoot curry, sticky rice, fermented fish, pork pickle and the thali, which is a whole meal on one plate.</p>
+    </div>
+    <div class="hut-art" aria-hidden="true">
+      <svg viewBox="0 0 620 400">
+        <rect x="0" y="352" width="620" height="48" fill="#16372F"/>
+        <!-- hut -->
+        <path d="M40 200 L180 70 L320 200 Z" fill="#8DB86B"/>
+        <g stroke="#0D2721" stroke-width="3" opacity=".45"><path d="M180 70 L80 200"/><path d="M180 70 L120 200"/><path d="M180 70 L160 200"/><path d="M180 70 L200 200"/><path d="M180 70 L240 200"/><path d="M180 70 L280 200"/></g>
+        <rect x="70" y="200" width="220" height="152" fill="#2E6152"/>
+        <g stroke="#16372F" stroke-width="4"><path d="M70 230 H290"/><path d="M70 262 H290"/><path d="M70 294 H290"/><path d="M70 326 H290"/></g>
+        <rect x="150" y="250" width="60" height="102" fill="#0D2721"/>
+        <rect x="64" y="196" width="10" height="156" fill="#C9D9A9"/><rect x="286" y="196" width="10" height="156" fill="#C9D9A9"/>
+        <!-- bamboo mat + cushion -->
+        <rect x="322" y="344" width="110" height="8" fill="#C9D9A9"/><g stroke="#8DB86B" stroke-width="2"><path d="M340 344v8M360 344v8M380 344v8M400 344v8M420 344v8"/></g>
+        <rect x="342" y="330" width="44" height="14" rx="7" fill="#C8102E"/>
+        <!-- tree + swing -->
+        <rect x="520" y="120" width="22" height="232" fill="#2E6152"/>
+        <path d="M410 150 C 420 110, 520 90, 600 130" stroke="#2E6152" stroke-width="16" fill="none" stroke-linecap="round"/>
+        <circle cx="560" cy="90" r="70" fill="#1F4A3F"/><circle cx="480" cy="110" r="50" fill="#1F4A3F"/>
+        <g class="swing">
+          <path d="M350 168 L338 300 M350 168 L392 300" stroke="#C9D9A9" stroke-width="3"/>
+          <rect x="326" y="298" width="80" height="10" rx="3" fill="#C9D9A9"/>
+        </g>
+        <!-- music notes -->
+        <g fill="#E8EFEA" opacity=".8"><circle cx="232" cy="120" r="7"/><rect x="237" y="88" width="3" height="32"/><circle cx="262" cy="104" r="6"/><rect x="266" y="76" width="3" height="28"/><rect x="237" y="88" width="32" height="4" transform="rotate(-20 237 88)"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="voices" aria-labelledby="v-h">
+  <div class="wrap">
+    <h2 id="v-h" class="reveal">What people say on the way out</h2>
+    <div class="quotes">
+      <blockquote class="q1 reveal"><p>“This is one place you shouldn’t miss in Pondicherry.”</p><footer>Sonam Lhamu</footer></blockquote>
+      <blockquote class="q2 reveal"><p>“Beef momo was juicy and the best.”</p><footer>A diner on Zomato, who also liked the floor seating</footer></blockquote>
+      <blockquote class="q3 reveal"><p>“If I could give 6 stars I would have.”</p><footer>Sammy van den Diepstraten</footer></blockquote>
+      <blockquote class="q4 reveal"><p>“Their beef lefu and smoked pork are the best in town.”</p><footer>A Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="visit" id="visit" aria-labelledby="vi-h">
+  <div class="wrap visit-grid">
+    <div>
+      <h2 id="vi-h">The Northeast is a long way from Pondicherry.</h2>
+      <p class="notfar">We are not.</p>
+      <dl class="facts">
+        <div><dt>Where</dt><dd>137/5 Auroville Road, Kuilapalayam, next to Auroville Bakery and opposite the SBI bank. Auroville, Tamil Nadu 605101.</dd></div>
+        <div><dt>When</dt><dd>Lunch 12 to 4 pm, dinner 5 to 10 pm. Saturdays straight through, 12 to 10 pm. Call ahead on holidays.</dd></div>
+        <div><dt>Call</dt><dd><a href="tel:+918218272228">+91 82182 72228</a></dd></div>
+        <div><dt>See the food first</dt><dd><a href="https://www.instagram.com/wawa_at_auroville/" target="_blank" rel="noopener">@wawa_at_auroville</a> on Instagram</dd></div>
+        <div><dt>Parking</dt><dd>A small space for two-wheelers out front.</dd></div>
+      </dl>
+      <a class="btn btn-go" href="https://www.google.com/maps/search/?api=1&amp;query=WAWA%27s+Restaurant+%26+Cafe+Auroville+Road" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <div class="map" aria-hidden="true">
+      <svg viewBox="0 0 600 460">
+        <rect width="600" height="460" fill="#E8EFEA"/>
+        <path d="M-10 250 C 150 230, 300 270, 610 220" stroke="#FFFFFF" stroke-width="42" fill="none"/>
+        <path d="M-10 250 C 150 230, 300 270, 610 220" stroke="#CBD3CC" stroke-width="2" stroke-dasharray="14 12" fill="none"/>
+        <text x="40" y="214" font-family="Supreme, sans-serif" font-size="17" fill="#435A52">Auroville Road</text>
+        <g font-family="Supreme, sans-serif" font-size="16" fill="#0D2721">
+          <rect x="164" y="290" width="152" height="64" rx="8" fill="#CBD3CC"/><text x="186" y="327">Auroville Bakery</text>
+          <rect x="390" y="120" width="110" height="60" rx="8" fill="#CBD3CC"/><text x="414" y="156">SBI bank</text>
+        </g>
+        <g class="pin">
+          <path d="M360 330 C 360 300, 330 290, 330 268 A30 30 0 0 1 390 268 C 390 290, 360 300, 360 330 Z" fill="#C8102E"/>
+          <circle cx="360" cy="268" r="11" fill="#E8EFEA"/>
+        </g>
+        <text x="320" y="372" font-family="Tanker, 'Arial Black', sans-serif" font-size="30" fill="#0D2721">WAWA’s</text>
+        <text x="30" y="430" font-family="Supreme, sans-serif" font-size="15" fill="#435A52">Towards Pondicherry ←</text>
+        <text x="450" y="430" font-family="Supreme, sans-serif" font-size="15" fill="#435A52">→ Auroville centre</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="close dark">
+  <div class="wrap foot">
+      <span>WAWA’s Restaurant &amp; Cafe, Auroville. Winner of the Swiggy Awards 2024.</span>
+      <span><a href="https://www.instagram.com/wawa_at_auroville/" target="_blank" rel="noopener">Instagram</a> &nbsp; <a href="tel:+918218272228">Call</a></span>
+      <span>An unofficial concept site made by a regular, not by the restaurant.</span>
+  </div>
+</footer>
+</main>
+
+<script>
+const MENU = [
+ {s:"Starters",g:"veg",t:"Veg starters",items:[["French fries",90],["Crispy honey potato",130],["Gobi Manchurian, dry / gravy","130 / 150"],["Mushroom Manchurian, dry / gravy","160 / 180"],["Lefu mushroom",180,"Sautéed in an umami spinach sauce"],["Paneer Manchurian, dry / gravy","260 / 280"],["Schezwan paneer, dry / gravy","270 / 290"],["Lefu paneer",290,"Sautéed in an umami spinach sauce"]]},
+ {s:"Starters",g:"chicken",t:"Chicken starters",items:[["Chicken lollipop, dry",190],["Chicken lollipop, sauce",210],["Chicken wings, original sauce",210],["Chicken wings, lefu sauce",230],["Crispy honey chicken",240],["Chilli chicken, dry / gravy","230 / 250"],["Chicken devil",240],["Chicken Manchurian, dry / gravy","230 / 250"],["Lefu chicken",250,"Sautéed in an umami spinach sauce"],["Chicken Schezwan, dry / gravy","240 / 260"]]},
+ {s:"Starters",g:"pork",t:"Pork starters",items:[["Pork chilli",280],["Pork roast",280],["Pork roast with bamboo shoot",320],["Smoked pork fry",320]]},
+ {s:"Starters",g:"beef",t:"Beef starters",items:[["Beef chilli",250],["Beef roast",250],["Devil beef",260],["Beef Schezwan, dry / gravy","260 / 280"],["Lefu beef",270,"Sautéed in an umami spinach sauce"]]},
+ {s:"Momos",g:"veg",t:"Veg momos",items:[["Steamed",130],["Pan fried",140],["Deep fried",150],["Kurkure",170]]},
+ {s:"Momos",g:"chicken",t:"Chicken momos",items:[["Steamed",160],["Pan fried",170],["Deep fried",180],["Kurkure",200]]},
+ {s:"Momos",g:"beef",t:"Beef momos",items:[["Steamed",170],["Pan fried",180],["Deep fried",190],["Kurkure",210]]},
+ {s:"Momos",g:"pork",t:"Pork momos",items:[["Steamed",180],["Pan fried",190],["Deep fried",200],["Kurkure",220]]},
+ {s:"Momos",g:"all",t:"In broth",items:[["Jhol momo","Ask","Momos in a hot, tangy soup"]]},
+ {s:"Thukpa",g:"all",t:"Thukpa",note:"Noodle soup",items:[["Veg thukpa",140,null,"veg"],["Chicken thukpa",170,null,"chicken"],["Beef thukpa",180,null,"beef"],["Pork thukpa",200,null,"pork"]]},
+ {s:"Rice & noodles",g:"veg",t:"Veg fried rice",items:[["Veg fried rice",140],["Chilli garlic",150],["Butter garlic",160],["Schezwan",160],["Lefu",170]]},
+ {s:"Rice & noodles",g:"chicken",t:"Chicken fried rice",items:[["Chicken fried rice",180],["Chilli garlic",190],["Butter garlic",200],["Schezwan",200],["Lefu",210]]},
+ {s:"Rice & noodles",g:"beef",t:"Beef fried rice",items:[["Beef fried rice",210],["Schezwan",230],["Lefu",240]]},
+ {s:"Rice & noodles",g:"pork",t:"Pork fried rice",items:[["Pork fried rice",220],["Schezwan",240],["Lefu",250]]},
+ {s:"Rice & noodles",g:"veg",t:"Veg noodles",items:[["Veg noodles",150],["Chilli garlic",160],["Butter garlic",170],["Schezwan",170],["Lefu",180]]},
+ {s:"Rice & noodles",g:"chicken",t:"Chicken noodles",items:[["Chicken noodles",190],["Chilli garlic",200],["Butter garlic",210],["Schezwan",210],["Lefu",220]]},
+ {s:"Rice & noodles",g:"beef",t:"Beef noodles",items:[["Beef noodles",200],["Schezwan",240],["Lefu",250]]},
+ {s:"Rice & noodles",g:"pork",t:"Pork noodles",items:[["Pork noodles",230],["Schezwan",250],["Lefu",260]]},
+ {s:"Curries & thali",g:"all",t:"Curries",note:"Chicken, pork and smoked pork come regular, with bamboo shoot, or with akhuni.",items:[["Paneer masala",200,null,"veg"],["Chicken curry",210,null,"chicken"],["Beef curry",220,null,"beef"],["Pork curry",240,null,"pork"],["Smoked pork curry",340,null,"pork"]]},
+ {s:"Curries & thali",g:"all",t:"WAWA’s thali",note:"Curry, kimchi, boiled vegetables, steamed rice and sticky rice kheer.",items:[["Veg thali",220,"With paneer masala","veg"],["Chicken thali",250,null,"chicken"],["Beef thali",270,null,"beef"],["Pork thali",300,"Pick regular, bamboo shoot or akhuni curry","pork"]]},
+ {s:"Bao",g:"all",t:"WAWA’s bao",note:"BBQ, sriracha or hoisin.",items:[["Chicken bao",160,null,"chicken"],["Beef bao",190,null,"beef"],["Pork bao",220,null,"pork"]]},
+ {s:"Sides & sweet",g:"all",t:"On the side",items:[["Steamed rice",60],["Boiled vegetables, the Northeast way",60],["King chilli chutney",110],["Fermented fish (ngari) chutney",110],["Akhuni chutney",110,"Fermented soybean"],["Singju salad",150,"Perilla seeds"],["Singju with fermented fish",180],["Kimchi",140]]},
+ {s:"Sides & sweet",g:"all",t:"Dessert",items:[["Sticky rice kheer",240]]},
+ {s:"Drinks",g:"all",t:"Tea, coffee and the rest",items:[["Black coffee",40],["Black tea",40],["Ginger and black pepper tea",50],["Lemon tea",50],["Milk tea",50],["Milk coffee",50],["Lemon juice",50],["Honey ginger tea",70],["Lemon soda",80],["Coke",40]]}
+];
+const SECTIONS=["All","Starters","Momos","Thukpa","Rice & noodles","Curries & thali","Bao","Sides & sweet","Drinks"];
+const PROTEINS=[["any","Everything"],["veg","Veg"],["chicken","Chicken"],["beef","Beef"],["pork","Pork"]];
+let sec="All", pro="any";
+const tabs=document.getElementById('tabs'), protein=document.getElementById('protein'), list=document.getElementById('menuList');
+function mkBtns(el,arr,cur,fn){el.innerHTML='';arr.forEach(a=>{const[k,l]=Array.isArray(a)?a:[a,a];const b=document.createElement('button');b.type='button';b.textContent=l;b.setAttribute('aria-pressed',k===cur);b.onclick=()=>fn(k);el.appendChild(b);});}
+const fmt=p=>p==="Ask"?"Ask":"₹"+p;
+function render(){
+  mkBtns(tabs,SECTIONS,sec,k=>{sec=k;render();});
+  mkBtns(protein,PROTEINS,pro,k=>{pro=k;render();});
+  let html='';
+  MENU.forEach(grp=>{
+    if(sec!=="All"&&grp.s!==sec) return;
+    let items=grp.items;
+    if(pro!=="any"){
+      if(grp.g!=="all"){ if(grp.g!==pro) items=[]; }
+      else items=items.filter(i=>i[3]?i[3]===pro:!(pro==="veg"&&/fish/i.test(i[0])));
+    }
+    if(!items.length) return;
+    html+=`<div class="menu-group"><h3>${grp.t}</h3>${grp.note?`<p class="note">${grp.note}</p>`:''}`+items.map(i=>`<div class="row"><span>${i[0]}</span><span class="p">${fmt(i[1])}</span>${i[2]?`<span class="desc">${i[2]}</span>`:''}</div>`).join('')+`</div>`;
+  });
+  list.innerHTML=html||`<p class="empty">Nothing in that combination. Try “Everything”, or ask the kitchen. They make changes for people all the time.</p>`;
+}
+render();
+
+/* momo builder */
+const PRICES={veg:[130,140,150,170],chicken:[160,170,180,200],beef:[170,180,190,210],pork:[180,190,200,220]};
+const STYLES=["Steamed","Pan fried","Deep fried","Kurkure"];
+const HINTS=["Soft, juicy, and the way most people start.","Steamed first, then crisped on the bottom in the pan.","Golden all over. Good with a cold lemon soda.","Coated and fried until it crunches. The loudest momo on the menu."];
+let f="pork",st=0;
+function chips(el,name,arr,cur,fn){el.innerHTML='';arr.forEach(([k,l])=>{const id=name+'-'+k;el.insertAdjacentHTML('beforeend',`<input type="radio" name="${name}" id="${id}" value="${k}" ${String(k)===String(cur)?'checked':''}><label for="${id}">${l}</label>`);});el.onchange=e=>fn(e.target.value);}
+chips(document.getElementById('fill'),'fill',[["veg","Veg"],["chicken","Chicken"],["beef","Beef"],["pork","Pork"]],f,v=>{f=v;upd();});
+chips(document.getElementById('style'),'style',STYLES.map((s,i)=>[i,s]),st,v=>{st=+v;upd();});
+const body=document.getElementById('mbody'),base=document.getElementById('mbase'),crumb=document.getElementById('mcrumb'),pleats=document.getElementById('mpleats'),knot=document.getElementById('mknot'),g=document.getElementById('momoG');
+function upd(){
+  const fills=["#F4F6F1","#F4F6F1","#E2B04A","#D99A33"], lines=["#CBD3CC","#CBD3CC","#B97D22","#8E5C17"];
+  body.setAttribute('fill',fills[st]);pleats.setAttribute('stroke',lines[st]);knot.setAttribute('fill',lines[st]);
+  base.setAttribute('opacity',st===1?1:0);crumb.setAttribute('opacity',st===3?1:0);
+  document.getElementById('oName').textContent=`${f[0].toUpperCase()+f.slice(1)} momos, ${STYLES[st].toLowerCase()}`;
+  document.getElementById('oPrice').textContent='₹'+PRICES[f][st];
+  document.getElementById('oHint').textContent=HINTS[st];
+  g.classList.remove('pop');void g.getBBox();g.classList.add('pop');setTimeout(()=>g.classList.remove('pop'),220);
+}
+upd();
+
+/* chilli bravery */
+const brave=document.getElementById('brave'),out=document.getElementById('braveOut'),pod=document.getElementById('chilliPod');
+const LEVELS=["Skip it. More momo for you.","Just a little on the side","A proper spoonful","Sweating, but proud","Order a second lemon soda now"];
+brave.oninput=()=>{const v=+brave.value;out.textContent=LEVELS[v];pod.style.transform=`rotate(${(v-2)*4}deg) scale(${1+v*.03})`;};
+brave.oninput();
+
+/* reveal + current nav */
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.2});
+document.querySelectorAll('.reveal,.dish').forEach(el=>io.observe(el));
+const navLinks=[...document.querySelectorAll('.nav ul a')];
+const nio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+e.target.id?'true':'false'));}}),{rootMargin:'-45% 0px -50% 0px'});
+['dishes','momos','menu','hut','visit'].forEach(id=>nio.observe(document.getElementById(id)));
+
+/* hero momo follows the pointer a little */
+if(!reduce){
+  const hm=document.getElementById('heroMomo'),hero=document.querySelector('.hero');
+  hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;hm.style.transform=`translate(${x*14}px,${y*10}px)`;});
+  hero.addEventListener('pointerleave',()=>hm.style.transform='');
+}
+</script>
+</body>
+</html>
